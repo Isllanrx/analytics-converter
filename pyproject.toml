@@ -3,6 +3,8 @@ name = "conversor-analitico"
 version = "2.0.0"
 description = "Conversor de arquivos CSV de alto desempenho com Clean Architecture"
 readme = "README.md"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = [
     "customtkinter>=5.0.0",

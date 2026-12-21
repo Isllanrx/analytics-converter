@@ -1,5 +1,7 @@
 # Analytical Converter - Enterprise Edition
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 High-performance data conversion platform designed for transforming CSV datasets into optimized Big Data formats using a Clean Architecture approach and SOLID principles.
 
 The system was engineered for scalability, maintainability and memory-efficient processing of large datasets.
@@ -233,4 +235,4 @@ Potential roadmap enhancements:
 
 # License
 
-This project is available under the MIT License.
+This project is available under the [MITNC-1.0 License](LICENSE).
